@@ -1075,6 +1075,8 @@ http://31.148.5.241/kanal_3/index.m3u8
 https://cdn01.setar.aw/Telearuba/telearuba/chunklist_w746916372.m3u8
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Whakaata Māori" tvg-chno="9005" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/nz/maori.png" group-title="OTHER INT",Whakaata Māori
 https://i.mjh.nz/.r/maori-tv.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="9007" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ34000158F_20260421T140108SQUARE.png" group-title="OTHER INT",MHz NOW
+https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WFUT.us (src09)" tvg-name="Unimás East" tvg-chno="9009" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/us/unimas.png" group-title="OTHER INT",Unimás East (WFUT-DT)
 https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8
 #EXTINF:-1 tvg-id="WXTV.us (src09)" tvg-name="Univision East" tvg-chno="9010" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/us/univision.png" group-title="OTHER INT",Univision East (WXTV-DT)
