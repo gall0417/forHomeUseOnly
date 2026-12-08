@@ -769,10 +769,12 @@ https://liveeu-gcp.alkassdigital.net/alkass6-p/main.m3u8
 https://liveeu-gcp.alkassdigital.net/alkass7-p/main.m3u8
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="SportItalia" tvg-chno="3060" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/it/sportitalia.png" group-title="ITALIAN;SPORTS",SportItalia
 https://edge-001.streamup.eu/sportitalia/sihd_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="DDSports.in" tvg-name="DD Sports" tvg-chno="3090" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/refs/heads/master/in/ddsports.png" group-title="SPORTS",DD Sports
+#EXTINF:-1 tvg-id="DDSports.in" tvg-name="DD Sports" tvg-chno="3080" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/refs/heads/master/in/ddsports.png" group-title="SPORTS",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="STARSPORTS 1" tvg-chno="3091" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/refs/heads/master/in/starsports1.png" group-title="SPORTS",STARSPORTS 1
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="STARSPORTS 1" tvg-chno="3081" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/refs/heads/master/in/starsports1.png" group-title="SPORTS",STARSPORTS 1
 http://41.205.93.154/STARSPORTS1/index.m3u8
+#EXTINF:-1 tvg-id="DAZNtv.ca" tvg-name="DAZNtv" tvg-chno="3090",DAZN TV
+https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
 #EXTINF:-1 tvg-id="DAZNWomensFootball.uk" tvg-name="DAZN Women's Football UK" tvg-chno="3098" tvg-logo="https://images.pluto.tv/channels/659bfdc66e4f6a0008ae4a3c/colorLogoPNG.png" group-title="SPORTS",DAZN Women's Football UK
 plugin://slyguy.pluto.tv.provider/?_=play&id=659bfdc66e4f6a0008ae4a3c&_is_live=1&_noresume=.pvr
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="DAZN Ringside USA" tvg-chno="3099" tvg-logo="https://images.pluto.tv/channels/649b6898f2ec0000081a9460/colorLogoPNG.png" group-title="SPORTS",DAZN Ringside USA
