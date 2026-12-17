@@ -779,8 +779,8 @@ https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
 plugin://slyguy.pluto.tv.provider/?_=play&id=659bfdc66e4f6a0008ae4a3c&_is_live=1&_noresume=.pvr
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="DAZN Ringside USA" tvg-chno="3099" tvg-logo="https://images.pluto.tv/channels/649b6898f2ec0000081a9460/colorLogoPNG.png" group-title="SPORTS",DAZN Ringside USA
 plugin://slyguy.pluto.tv.provider/?_=play&id=649b6898f2ec0000081a9460&_is_live=1&_noresume=.pvr
-#EXTINF:-1 tvg-id="" tvg-name="game+" tvg-chno="3100" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/ca/gameplus.png" group-title="SPORTS;CANADA",game+
-https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Scripps Sports" tvg-chno="3100" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/us/scrippssports.png" group-title="SPORTS;USA",Scripps Sports
+plugin://slyguy.samsung.tv.plus/?_=play&id=US400221W2&_is_live=1&_noresume=.pvr
 #EXTINF:-1 tvg-id="TSN1(English).ca" tvg-name="TSN 1" tvg-chno="3101" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/ca/tsn1.png" group-title="SPORTS;CANADA",TSN 1 (ONCE PER DAY)
 https://tvpass.org/live/tsn1/hd
 #EXTINF:-1 tvg-id="TSN2(English).ca" tvg-name="TSN 2" tvg-chno="3102" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/ca/tsn2.png" group-title="SPORTS;CANADA",TSN 2 (ONCE PER DAY)
@@ -1177,6 +1177,8 @@ https://d9fqo6nfqlv2h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://d1pmpe0hs35ka5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-39hsskpppgf72/K2_IT.m3u8
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Frisbee" tvg-chno="11044" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/it/frisbee.png" group-title="ITALIAN;KIDS",Frisbee
 https://d6m7lubks416z.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zmbstsedxme9s/Frisbee_IT.m3u8
+#EXTINF:-1 tvg-id="RaiNews24(Italian).ca" tvg-name="RAI News 24" tvg-chno="11048" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/it/rainews24.png" group-title="NEWS",RAI News 24
+https://jmp2.uk/stvp-IT3200004WU
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="DMAX" tvg-chno="11052" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/de/dmax.png" group-title="ITALIAN",DMAX
 https://d2j2nqgg7bzth.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-02k1gv1j0ufwn/DMAX_IT.m3u8
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="HGTV Italia" tvg-chno="11056" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/us/hgtv.png" group-title="ITALIAN",HGTV Italia
@@ -1187,6 +1189,8 @@ https://d205m6k582pec4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 plugin://slyguy.samsung.tv.plus/?_=play&id=IT1000002TG&_is_live=1&_noresume=.pvr
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="EuroNews" tvg-chno="11999" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Euronews._2016_alternative_logo.png/240px-Euronews._2016_alternative_logo.png" group-title="ITALIAN;NEWS",EuroNews
 plugin://slyguy.plex.live/?_=play&id=647f8d22a2fc3fadb4721685-6245f13093b402a3d1097789&_is_live=1&_noresume=.pvr
+#EXTINF:-1 tvg-id="" tvg-name="Scripps Sports" tvg-chno="13100" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/us/scrippssports.png" group-title="SPORTS;USA",Scripps Sports
+https://jmp2.uk/stvp-US400221W2
 #EXTINF:-1 tvg-id="FS1.us" tvg-name="FS1" tvg-chno="13121" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/us/foxsports1.png" group-title="SPORTS",FS1
 http://190.11.225.124:5000/live/fs1_hd/playlist.m3u8
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Match!" tvg-chno="13500" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/ru/match.png" group-title="SPORTS",Матч!
